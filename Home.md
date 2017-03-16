@@ -1,1 +1,1 @@
-Welcome to the mtadayz wiki!
+## Welcome to the MTA:DayZ Wiki!
